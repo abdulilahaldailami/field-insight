@@ -1,4 +1,5 @@
 # Field Insight
+Field Insight — مبادرة عبدالإله الديلمي لتقييم تقنيات ومنتجات البناء ميدانياً في السعودية بفريق من أربعة مجموع خبراتهم 83 سنة.
 
 Owner: Abdulilah Al-Dailami, Riyadh, Saudi Arabia.
 Public link: https://field-insight.floot.app
