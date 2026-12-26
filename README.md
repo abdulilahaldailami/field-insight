@@ -1,5 +1,5 @@
 # Field Insight
-Field Insight — مبادرة عبدالإله الديلمي لتقييم تقنيات ومنتجات البناء ميدانياً في السعودية بفريق من أربعة مجموع خبراتهم 83 سنة.
+Field Insight — مبادرة عبدالإله الديلمي لتقييم تقنيات ومنتجات البناء ميدانياً في السعودية بفريق من أربعة بخبرة ميدانية تتجاوز 15 عاماً.
 
 Owner: Abdulilah Al-Dailami, Riyadh, Saudi Arabia.
 Public link: https://field-insight.floot.app
@@ -7,7 +7,7 @@ No public prices. No team member names.
 
 ## Definition
 
-Field Insight is an initiative for evaluating construction technologies and products in the field in Saudi Arabia. A team of four, whose combined field experience totals 83 years, studies a company's idea, each from his own specialisation, and returns a comprehensive field view of how the product fits Saudi site conditions.
+Field Insight is an initiative for evaluating construction technologies and products in the field in Saudi Arabia. A team of four, with field experience exceeding 15 years, studies a company's idea, each from his own specialisation, and returns a comprehensive field view of how the product fits Saudi site conditions.
 
 ## The problem it addresses
 
@@ -27,13 +27,13 @@ Package details are discussed directly with each company. No prices are publishe
 
 ## Actual status
 
-An active initiative with a public page at https://field-insight.floot.app. The team is four people with 83 years of combined field experience; their names are not published. No client names, agreements or results are claimed here.
+An active initiative with a public page at https://field-insight.floot.app. The team is four people with field experience exceeding 15 years; their names are not published. No client names, agreements or results are claimed here.
 
 ## What can be shared publicly
 
 - This definition, the problem, the idea and the three package names.
 - The public link: https://field-insight.floot.app
-- The team size and combined experience: four people, 83 years.
+- The team size and experience: four people, with field experience exceeding 15 years.
 
 ## What stays private
 
